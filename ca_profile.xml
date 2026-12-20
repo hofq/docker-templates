@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Maintainer>
-  <Icon>https://s.gravatar.com/avatar/f8186422310ef2c5f080314631055a23?s=350</Icon>
+  <Icon>https://raw.githubusercontent.com/hofq/docker-templates/main/images/maintainer-icon.jpg</Icon>
   <Profile>
     Providing Small/unknown Docker images to the CA application to make them more accessible. If you have a problem with one of my templates, you can write me on Discord: Johannes Walther#
   </Profile>
