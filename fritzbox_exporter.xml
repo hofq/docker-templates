@@ -19,7 +19,6 @@ Docs: https://fritz-exporter.readthedocs.io/en/latest/quickstart.html &#xD;
   <Category>Network:Other Tools:Utilities</Category>
   <WebUI></WebUI>
   <TemplateURL/>
-  <Icon>https://upload.wikimedia.org/wikipedia/de/thumb/6/68/Fritz%21_Logo.svg/1024px-Fritz%21_Logo.svg.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
